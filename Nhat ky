@@ -1,0 +1,79 @@
+#pragma once
+#include <string>
+#include <vector>
+#include <iostream>
+#include <iomanip>
+#include <algorithm>
+#include "Ngay.h"
+
+enum class LoaiPhieu {
+    Nhap,
+    XuatBan,
+    XuatHuy
+};
+
+struct BanGhiNhatKy {
+    std::string maPhieu;
+    LoaiPhieu loai = LoaiPhieu::Nhap;
+    Ngay thoiGian;
+    std::string maMH;
+    std::string tenMH;
+    std::string maLo;
+    int soLuong = 0;      
+    int tonSauPhieu = 0;  /
+    std::string lyDo;     
+};
+
+class NhatKyKho {
+private:
+    std::vector<BanGhiNhatKy> ds;
+
+    static const char* tenLoai(LoaiPhieu loai) {
+        switch (loai) {
+            case LoaiPhieu::Nhap:    return "NHAP";
+            case LoaiPhieu::XuatBan: return "XUAT_BAN";
+            case LoaiPhieu::XuatHuy: return "XUAT_HUY";
+        }
+        return "KHAC";
+    }
+
+public:
+    void ghi(const BanGhiNhatKy& banGhi) {
+        ds.push_back(banGhi);
+    }
+
+    const std::vector<BanGhiNhatKy>& tatCa() const { return ds; }
+
+    void hienThi(std::ostream& out = std::cout,
+                 const LoaiPhieu* boLocLoai = nullptr,
+                 const std::string& maMH = "") const {
+        out << "\n=== NHAT KY KHO ===\n";
+        out << std::left
+            << std::setw(10) << "MaPhieu"
+            << std::setw(10) << "Loai"
+            << std::setw(12) << "Ngay"
+            << std::setw(10) << "MaMH"
+            << std::setw(10) << "MaLo"
+            << std::setw(8)  << "SL"
+            << std::setw(10) << "TonSau"
+            << "LyDo / GhiChu\n";
+
+        int dem = 0;
+        for (const auto& g : ds) {
+            if (boLocLoai && g.loai != *boLocLoai) continue;
+            if (!maMH.empty() && g.maMH != maMH) continue;
+
+            out << std::left
+                << std::setw(10) << g.maPhieu
+                << std::setw(10) << tenLoai(g.loai)
+                << std::setw(12) << g.thoiGian.toString()
+                << std::setw(10) << g.maMH
+                << std::setw(10) << g.maLo
+                << std::setw(8)  << g.soLuong
+                << std::setw(10) << g.tonSauPhieu
+                << g.lyDo << '\n';
+            ++dem;
+        }
+        if (dem == 0) out << "(Khong co ban ghi nao phu hop)\n";
+    }
+};
