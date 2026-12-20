@@ -1,0 +1,40 @@
+class PhieuXuatHuy : public PhieuXuat {
+private:
+    string lyDo;
+
+protected:
+    void kiemTraHopLe(Kho& k) const override {
+        kiemTraLo(k);
+
+        if (lyDo.empty())
+            throw LoiKho("Phai nhap ly do huy.");
+
+        // Cho phep huy hang hong chua het han
+        // hoac hang da het han.
+    }
+
+    void capNhatTon(Kho& k) const override {
+        k.timLo(maLo)->giam(soLuong);
+    }
+
+    void ghiNhatKy(Kho& k) const override {
+        k.ghiLog(moTa());
+    }
+
+public:
+    PhieuXuatHuy(string mp, string mh, string ml,
+                 int sl, string ngay, string lyDo)
+        : PhieuXuat(mp, mh, ml, sl, ngay),
+          lyDo(lyDo) {}
+
+    string moTa() const override {
+        ostringstream s;
+
+        s << ngayLap << " | XUAT HUY | " << maPhieu
+          << " | " << maHang << " | " << maLo
+          << " | SL " << soLuong
+          << " | Ly do: " << lyDo;
+
+        return s.str();
+    }
+};
