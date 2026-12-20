@@ -22,4 +22,4 @@ public:
     bool operator<(const Ngay& o) const;
     bool operator<=(const Ngay& o) const;
 };
-long long soNgayConLaiHetHan(const Ngay& hanDung, const Ngay& ngayHienTai);
+long long soNgayConLaiTruocHan(const Ngay& hanDung, const Ngay& ngayHienTai);
