@@ -1,6 +1,5 @@
 #ifndef MATHANGDEHONG_H
 #define MATHANGDEHONG_H
-
 #include "MatHang.h"
 
 class MatHangDeHong : public MatHang {
