@@ -1,6 +1,6 @@
 #pragma once
 
-class XuLyNgay {
+class Ngay {
 private:
     int ngay = 1;
     int thang = 1;
