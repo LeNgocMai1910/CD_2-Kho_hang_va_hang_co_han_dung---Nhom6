@@ -78,7 +78,7 @@ void MatHangDeHong::nhap() {
 }
 
 void MatHangDeHong::xuat() {
-    cout << "\n===== MAT HANG DE HONG =====\n";
+    cout << "\nMAT HANG DE HONG\n";
     xuatThongTinChung();
     cout << "Ngay san xuat: " << ngaySanXuat << endl;
     cout << "Han su dung: " << hanSuDung << endl;
