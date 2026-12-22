@@ -1,0 +1,44 @@
+void xuatFEFO(const string& maHang, int soLuongCanXuat, const string& ngayHienTai) {
+    MatHang* mh = timHang(maHang);
+    if (mh == nullptr)
+        throw LoiKho("Khong tim thay mat hang: " + maHang);
+    if (soLuongCanXuat <= 0)
+        throw LoiKho("So luong xuat khong hop le.");
+
+    // 1. Thu thập chỉ số các lô hợp lệ (đúng mã hàng, còn tồn, chưa hết hạn)
+    vector<size_t> idxHopLe;
+    int tongKhaDung = 0;
+
+    for (size_t i = 0; i < dsLo.size(); ++i) {
+        if (dsLo[i].getMaHang() != maHang || dsLo[i].getSoLuong() <= 0)
+            continue;
+        if (mh->kiemTraHanDung(dsLo[i].getHanDung(), ngayHienTai))
+            continue; // Đã quá hạn -> không xuất FEFO
+
+        idxHopLe.push_back(i);
+        tongKhaDung += dsLo[i].getSoLuong();
+    }
+
+    if (tongKhaDung < soLuongCanXuat)
+        throw LoiKho("Khong du ton kha dung theo FEFO.");
+
+    // 2. Sắp xếp lô hợp lệ theo hạn dùng tăng dần (hạn gần nhất xuất trước)
+    sort(idxHopLe.begin(), idxHopLe.end(), [&](size_t a, size_t b) {
+        return XuLyNgay::soNgay(dsLo[a].getHanDung()) <
+               XuLyNgay::soNgay(dsLo[b].getHanDung());
+    });
+
+    // 3. Trừ tồn lần lượt và ghi nhật ký
+    int conLai = soLuongCanXuat;
+    for (size_t idx : idxHopLe) {
+        if (conLai == 0) break;
+        int lay = min(dsLo[idx].getSoLuong(), conLai);
+        dsLo[idx].giamSoLuong(lay);
+        conLai -= lay;
+
+        nhatKy.push_back(
+            "FEFO Xuat " + maHang + " | Lo " + dsLo[idx].getMaLo() +
+            " | SL=" + to_string(lay) + " | Ngay=" + ngayHienTai
+        );
+    }
+}
