@@ -1,0 +1,10 @@
+void thucThiPhieu(unique_ptr<Phieu> phieu) {
+    if (!phieu)
+        throw LoiKho("Con tro phieu rong.");
+
+    // 1. Chay quy trinh khoa cung (kiemTraHopLe -> capNhatTon -> ghiNhatKy)
+    phieu->xuLy(*this);
+
+    // 2. Luu lich su phieu sau khi da xu ly thanh cong tren kho that
+    dsPhieu.push_back(move(phieu));
+}
