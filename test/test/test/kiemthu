@@ -1,0 +1,475 @@
+==================================================
+KT01 - KIEM THU THEM MAT HANG THUONG
+==================================================
+
+Muc dich:
+Kiem tra chuc nang them mat hang thuong vao kho.
+
+Du lieu dau vao:
+Chon: 8
+Chon loai: 1
+Ma hang: MH01
+Ten hang: GAO
+Don vi: BAO
+Ton toi thieu: 10
+
+Ket qua mong doi:
+Luu HANG, tang danh sach mat hang.
+
+Ket qua thuc te:
+Da them mat hang va luu du lieu.
+
+Trang thai: PASS
+
+
+==================================================
+KT02 - KIEM THU THEM THUC PHAM LANH
+==================================================
+
+Muc dich:
+Kiem tra chuc nang them thuc pham lanh co nhiet do bao quan.
+
+Du lieu dau vao:
+Chon: 8
+Chon loai: 3
+Ma hang: MH02
+Ten hang: CA HOI
+Don vi: KG
+Ton toi thieu: 5
+Nhiet do bao quan (C): -18
+
+Ket qua mong doi:
+Luu HANG kem nhiet do -18 C.
+
+Ket qua thuc te:
+Da them mat hang va luu du lieu.
+
+Trang thai: PASS
+
+
+==================================================
+KT03 - KIEM THU THEM MAT HANG (BIEN MINTON)
+==================================================
+
+Muc dich:
+Kiem tra gia tri bien nho nhat hop le cua ton toi thieu (minTon = 0).
+
+Du lieu dau vao:
+Chon: 8
+Chon loai: 2
+Ma hang: MH03
+Ten hang: KIM CHI
+Don vi: GOI
+Ton toi thieu: 0
+
+Ket qua mong doi:
+Hop le, luu mat hang.
+
+Ket qua thuc te:
+Da them mat hang va luu du lieu.
+
+Trang thai: PASS
+
+
+==================================================
+KT04 - KIEM THU THEM MAT HANG (LOI MINTON)
+==================================================
+
+Muc dich:
+Kiem tra bat loi khi nhap ton toi thieu nho hon 0.
+
+Du lieu dau vao:
+Chon: 8
+Ton toi thieu: -1
+
+Ket qua mong doi:
+Bao loi ngoai pham vi, yeu cau nhap lai.
+
+Ket qua thuc te:
+So khong hop le hoac ngoai pham vi.
+
+Trang thai: PASS
+
+
+==================================================
+KT05 - KIEM THU LAP PHIEU NHAP HOP LE
+==================================================
+
+Muc dich:
+Kiem tra lap phieu nhap cho mat hang co han dung voi du lieu hop le.
+
+Du lieu dau vao:
+Chon: 1
+Ma phieu: PN05
+Ma hang: MH02
+Ma lo: LO01
+So luong: 20
+Han dung (dd/mm/yyyy): 30/12/2028
+
+Ket qua mong doi:
+Tang ton LO01, ghi nhat ky NHAP.
+
+Ket qua thuc te:
+Lap phieu thanh cong, da luu du lieu.
+
+Trang thai: PASS
+
+
+==================================================
+KT06 - KIEM THU LAP PHIEU NHAP (BIEN SL = 0)
+==================================================
+
+Muc dich:
+Kiem tra tu choi khi so luong nhap bang 0.
+
+Du lieu dau vao:
+Chon: 1
+So luong: 0
+
+Ket qua mong doi:
+Tu choi (docSo bao loi), yeu cau nhap lai.
+
+Ket qua thuc te:
+So khong hop le hoac ngoai pham vi.
+
+Trang thai: PASS
+
+
+==================================================
+KT07 - KIEM THU LAP PHIEU NHAP (BIEN SL MAX)
+==================================================
+
+Muc dich:
+Kiem tra gia tri bien lon nhat hop le cua so luong nhap (1000000).
+
+Du lieu dau vao:
+Chon: 1
+Ma phieu: PN03
+Ma hang: MH01
+Ma lo: LO03
+So luong: 1000000
+
+Ket qua mong doi:
+Hop le (khong vuot gioi han docSo), luu phieu nhap.
+
+Ket qua thuc te:
+Lap phieu thanh cong, da luu du lieu.
+
+Trang thai: PASS
+
+
+==================================================
+KT08 - KIEM THU LAP PHIEU NHAP (LOI SL AM)
+==================================================
+
+Muc dich:
+Kiem tra bat loi khi nhap so luong am.
+
+Du lieu dau vao:
+Chon: 1
+So luong: -5
+
+Ket qua mong doi:
+Bao loi, khong tao lo.
+
+Ket qua thuc te:
+So khong hop le hoac ngoai pham vi.
+
+Trang thai: PASS
+
+
+==================================================
+KT09 - KIEM THU LAP PHIEU NHAP (LOI MA HANG)
+==================================================
+
+Muc dich:
+Kiem tra bat loi khi nhap ma mat hang khong ton tai.
+
+Du lieu dau vao:
+Chon: 1
+Ma phieu: PN09
+Ma hang: MH999
+Ma lo: LO09
+So luong: 10
+
+Ket qua mong doi:
+Bao Mat hang khong ton tai.
+
+Ket qua thuc te:
+Loi: Mat hang khong ton tai.
+
+Trang thai: PASS
+
+
+==================================================
+KT10 - KIEM THU LAP PHIEU NHAP (LOI TRUNG LO)
+==================================================
+
+Muc dich:
+Kiem tra bat loi khi nhap trung ma lo hang da ton tai.
+
+Du lieu dau vao:
+Chon: 1
+Ma phieu: PN10_TRUNG
+Ma hang: MH02
+Ma lo: LO01
+So luong: 10
+Han dung (dd/mm/yyyy): 30/12/2028
+
+Ket qua mong doi:
+Bao Trung ma lo hang.
+
+Ket qua thuc te:
+Loi: Trung ma lo hang.
+
+Trang thai: PASS
+
+
+==================================================
+KT11 - KIEM THU LAP PHIEU NHAP (LOI HAN DUNG)
+==================================================
+
+Muc dich:
+Kiem tra bat loi khi hang de hong co han dung rong hoac nho hon ngay lap.
+
+Du lieu dau vao:
+Chon: 1
+Ma hang: MH02
+Han dung (dd/mm/yyyy): 01/01/2020 (hoac de trong)
+
+Ket qua mong doi:
+Bao loi, khong luu giao dich.
+
+Ket qua thuc te:
+Loi: Khong nhap hang da het han. (hoac Khong duoc de trong!)
+
+Trang thai: PASS
+
+
+==================================================
+KT12 - KIEM THU LAP PHIEU NHAP (HANG THUONG)
+==================================================
+
+Muc dich:
+Kiem tra bat loi trong tang nghiep vu khi truyen han dung cho mat hang thuong.
+
+Du lieu dau vao:
+PHIEU|1|PN12_LOI|MH01|LO12_LOI|10|22/12/2026|30/12/2028
+
+Ket qua mong doi:
+Bao Hang thuong khong dung han su dung.
+
+Ket qua thuc te:
+Loi: Hang thuong khong dung han su dung.
+
+Trang thai: PASS
+
+
+==================================================
+KT13 - KIEM THU LAP PHIEU XUAT BAN HOP LE
+==================================================
+
+Muc dich:
+Kiem tra lap phieu xuat ban voi lo hang con han va du so luong ton.
+
+Du lieu dau vao:
+Chon: 2
+Ma phieu: MH02
+Ma hang: MH02
+Ma lo: LO01
+So luong: 5
+
+Ket qua mong doi:
+Giam ton LO01, ghi nhat ky XUAT BAN.
+
+Ket qua thuc te:
+Lap phieu thanh cong, da luu du lieu.
+
+Trang thai: PASS
+
+
+==================================================
+KT14 - KIEM THU LAP PHIEU XUAT BAN (VUOT TON)
+==================================================
+
+Muc dich:
+Kiem tra bat loi khi so luong xuat ban vuot qua so luong ton cua lo.
+
+Du lieu dau vao:
+Chon: 2
+Ma hang: MH02
+Ma lo: LO01
+So luong: 999
+
+Ket qua mong doi:
+Bao So luong xuat vuot ton., giu nguyen ton kho.
+
+Ket qua thuc te:
+Loi: So luong xuat vuot ton.
+
+Trang thai: PASS
+
+
+==================================================
+KT15 - KIEM THU LAP PHIEU XUAT BAN (HET HAN)
+==================================================
+
+Muc dich:
+Kiem tra chan xuat ban doi voi lo hang da het han su dung.
+
+Du lieu dau vao:
+Chon: 2
+Ma hang: MH02
+Ma lo: LO_HET (Han: 05/01/2020)
+So luong: 5
+
+Ket qua mong doi:
+Bao Hang het han, khong duoc xuat ban.
+
+Ket qua thuc te:
+Loi: Hang het han, khong duoc xuat ban.
+
+Trang thai: PASS
+
+
+==================================================
+KT16 - KIEM THU LAP PHIEU XUAT HUY HOP LE
+==================================================
+
+Muc dich:
+Kiem tra lap phieu xuat huy hop le co nhap ly do huy.
+
+Du lieu dau vao:
+Chon: 3
+Ma phieu: PH16
+Ma hang: MH02
+Ma lo: LO01
+So luong: 5
+Ly do huy: HET HAN
+
+Ket qua mong doi:
+Giam ton, ghi nhat ky XUAT HUY kem ly do.
+
+Ket qua thuc te:
+Lap phieu thanh cong, da luu du lieu.
+
+Trang thai: PASS
+
+
+==================================================
+KT17 - KIEM THU LAP PHIEU XUAT HUY (RONG LY DO)
+==================================================
+
+Muc dich:
+Kiem tra bat loi khi de trong hoac chi nhap khoang trang o ly do huy.
+
+Du lieu dau vao:
+Chon: 3
+Ly do huy: "" (hoac chi khoang trang)
+
+Ket qua mong doi:
+Bao loi / yeu cau nhap lai, khong huy.
+
+Ket qua thuc te:
+Khong duoc de trong!
+
+Trang thai: PASS
+
+
+==================================================
+KT18 - KIEM THU CANH BAO TON THAP
+==================================================
+
+Muc dich:
+Kiem tra chuc nang hien thi cac mat hang co tong ton thap hon minTon.
+
+Du lieu dau vao:
+Chon: 5
+
+Ket qua mong doi:
+In mat hang kem thong tin Ton < minTon.
+
+Ket qua thuc te:
+Khong co mat hang ton thap.
+
+Trang thai: PASS
+
+
+==================================================
+KT19 - KIEM THU CANH BAO SAP HET HAN
+==================================================
+
+Muc dich:
+Kiem tra canh bao lo hang sap het han hoac da het han trong vong N ngay.
+
+Du lieu dau vao:
+Chon: 6
+So ngay N: 7
+
+Ket qua mong doi:
+In SAP HET HAN / DA HET HAN kem so ngay con lai.
+
+Ket qua thuc te:
+DA HET HAN | CA HOI | Lo LO_HET | Ton 10 | Han 05/01/2020 | So ngay con lai: -2543
+
+Trang thai: PASS
+
+
+==================================================
+KT20 - KIEM THU XEM NHAT KY KHO
+==================================================
+
+Muc dich:
+Kiem tra hien thi day du lich su giao dich nhap, xuat ban, xuat huy.
+
+Du lieu dau vao:
+Chon: 7
+
+Ket qua mong doi:
+In du cac dong giao dich theo thu tu.
+
+Ket qua thuc te:
+
+Trang thai: PASS
+
+
+==================================================
+KT21 - KIEM THU MENU (SAI KIEU / RONG / PHAM VI)
+==================================================
+
+Muc dich:
+Kiem tra kha nang bat loi nhap lieu o menu chinh.
+
+Du lieu dau vao:
+Chon: abc 
+Chon: 'Enter' rong 
+Chon: 99
+
+Ket qua mong doi:
+Khong treo/lap vo han, bao loi & yeu cau nhap lai.
+
+Ket qua thuc te:
+So khong hop le hoac ngoai pham vi. 
+Khong duoc de trong!
+So khong hop le hoac ngoai pham vi. 
+
+Trang thai: PASS
+
+
+==================================================
+KT22 - KIEM THU MENU (THOAT CHUONG TRINH)
+==================================================
+
+Muc dich:
+Kiem tra thoat chuong trinh an toan.
+
+Du lieu dau vao:
+Chon: 0
+
+Ket qua mong doi:
+In Ket thuc. va thoat ma 0.
+
+Ket qua thuc te:
+Ket thuc.
+
+Trang thai: PASS
