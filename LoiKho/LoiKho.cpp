@@ -1,1 +1,1 @@
-#include "LoiKho.h"
+throw LoiKho();
