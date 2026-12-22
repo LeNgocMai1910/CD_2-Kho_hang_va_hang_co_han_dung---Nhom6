@@ -3,11 +3,20 @@
 
 #include <memory>
 #include <string>
-#include "PhieuFactory.h"
-using namespace std;
+
+#include "../Phieu/Phieu.h"
 
 class PhieuFactory {
 public:
-    static unique_ptr<PhieuFactory> taoPhieu(const string& loai);
+    static std::unique_ptr<Phieu> tao(
+        int loai,
+        std::string mp,
+        std::string mh,
+        std::string ml,
+        int sl,
+        std::string ngay,
+        std::string tt
+    );
 };
+
 #endif
