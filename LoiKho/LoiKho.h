@@ -1,17 +1,13 @@
 #ifndef LOIKHO_H
 #define LOIKHO_H
 
-#include <exception>
+#include <stdexcept>
 #include <string>
-using namespace std;
-class LoiKho : public exception {
-private:
-    string thongBao;
+
+class LoiKho : public std::runtime_error {
 public:
-    LoiKho(string tb) : thongBao(tb) {}
-    virtual ~LoiKho() throw() {}
-    virtual const char* what() const throw() {
-        return thongBao.c_str();
-    }
+    explicit LoiKho(const std::string& s)
+        : std::runtime_error(s) {}
 };
+
 #endif
