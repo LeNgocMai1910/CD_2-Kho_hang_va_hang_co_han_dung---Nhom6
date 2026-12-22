@@ -2,7 +2,7 @@
 #define PHIEUFACTORY_H
 #include <memory>
 #include <string>
-#include "../Phieu/Phieu.h"
+#include "Phieu.h"
 class PhieuFactory {
 public:
     static std::unique_ptr<Phieu> tao(
